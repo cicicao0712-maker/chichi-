@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="个人品牌展示网站 - 专业、现代、简洁的个人品牌展示平台" />
+  <title>个人品牌展示 — Chen CAO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- 导航栏 -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="brand">
+        <div class="brand-avatar">CC</div>
+        <div>
+          <div class="brand-name">Chen CAO</div>
+          <div class="brand-sub">Internet Operations</div>
+        </div>
+      </div>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-label="打开菜单">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav" class="nav-actions">
+        <a href="#about">关于</a>
+        <a href="#work">作品</a>
+        <a href="#blog">文章</a>
+        <a href="#contact" class="btn primary-btn small">联系我</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content reveal">
+          <h1 class="hero-title">打造个人品牌，<br>连接行业通道</h1>
+          <p class="hero-lead">我专注于增长、生命周期和产品运营，与B端和市场团队合作，将数据转化为可复用的增长引擎。</p>
+          <div class="hero-ctas">
+            <a href="#work" class="btn primary-btn">查看作品</a>
+            <a href="#contact" class="btn secondary-btn">联系洽谈</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 个人简介区域 -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>关于我</h2>
+          <p class="section-subtitle">职业背景与专业定位</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <div class="avatar-container">
+              <div class="avatar">CC</div>
+            </div>
+            <h3>Chen CAO</h3>
+            <p class="role">Internet Operations Specialist</p>
+            <p class="bio">专注于增长运营、用户激活和生命周期管理，擅长通过数据驱动的方法设计和优化用户体验。</p>
+          </div>
+
+          <div class="stats-container reveal">
+            <div class="stat-card">
+              <div class="stat-number">8+</div>
+              <div class="stat-label">年行业经验</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">15+</div>
+              <div class="stat-label">成功项目</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">50M+</div>
+              <div class="stat-label">服务用户规模</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 核心技能 -->
+        <div class="skills-container reveal">
+          <h3>核心能力</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <span class="skill-icon">📊</span>
+              <div>
+                <h4>数据分析</h4>
+                <p>实验设计、漏斗分析、用户行为洞察</p>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-icon">🚀</span>
+              <div>
+                <h4>增长策略</h4>
+                <p>渠道优化、激活流程、转化率提升</p>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-icon">♻️</span>
+              <div>
+                <h4>生命周期运营</h4>
+                <p>用户粘性、留存优化、流失防控</p>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-icon">⚙️</span>
+              <div>
+                <h4>流程自动化</h4>
+                <p>营销自动化、数据集成、工具应用</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品展示区域 -->
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>精选作品</h2>
+          <p class="section-subtitle">带来实际商业价值的案例展示</p>
+        </div>
+
+        <!-- 筛选标签 -->
+        <div class="filter-tags reveal">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="growth">增长</button>
+          <button class="filter-btn" data-filter="activation">激活</button>
+          <button class="filter-btn" data-filter="lifecycle">留存</button>
+        </div>
+
+        <!-- 项目卡片网格 -->
+        <div class="projects-grid reveal">
+          <article class="project-card" data-category="growth">
+            <div class="project-image">
+              <div class="image-placeholder">📈</div>
+            </div>
+            <div class="project-content">
+              <h3>社交平台新用户激活优化</h3>
+              <p>通过A/B测试优化新用户首次体验流程，将激活率提升35%，核心指标稳定增长。</p>
+              <div class="project-tags">
+                <span class="tag">数据分析</span>
+                <span class="tag">A/B测试</span>
+                <span class="tag">用户研究</span>
+              </div>
+              <a href="#" class="project-link">查看详情 →</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="activation">
+            <div class="project-image">
+              <div class="image-placeholder">🎯</div>
+            </div>
+            <div class="project-content">
+              <h3>电商平台转化率提升项目</h3>
+              <p>优化订单流程、简化支付步骤，将转化率提高28%，客户单价上升18%。</p>
+              <div class="project-tags">
+                <span class="tag">UX优化</span>
+                <span class="tag">转化漏斗</span>
+                <span class="tag">支付体验</span>
+              </div>
+              <a href="#" class="project-link">查看详情 →</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="lifecycle">
+            <div class="project-image">
+              <div class="image-placeholder">👥</div>
+            </div>
+            <div class="project-content">
+              <h3>用户留存和复购机制设计</h3>
+              <p>建立分级营销体系和自动化留存模型，将用户留存率提升42%，复购周期缩短。</p>
+              <div class="project-tags">
+                <span class="tag">自动化营销</span>
+                <span class="tag">分层运营</span>
+                <span class="tag">增长模型</span>
+              </div>
+              <a href="#" class="project-link">查看详情 →</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="growth">
+            <div class="project-image">
+              <div class="image-placeholder">💡</div>
+            </div>
+            <div class="project-content">
+              <h3>新业务线用户冷启动策略</h3>
+              <p>设计和执行新产品冷启动方案，快速获取1000+早期用户，建立核心反馈循环。</p>
+              <div class="project-tags">
+                <span class="tag">产品增长</span>
+                <span class="tag">用户招募</span>
+                <span class="tag">反馈运营</span>
+              </div>
+              <a href="#" class="project-link">查看详情 →</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="activation">
+            <div class="project-image">
+              <div class="image-placeholder">🔄</div>
+            </div>
+            <div class="project-content">
+              <h3>渠道投放效果优化系统</h3>
+              <p>建立投放效果评估框架，优化各渠道配置，平均CPA下降40%，ROI增长3倍。</p>
+              <div class="project-tags">
+                <span class="tag">渠道优化</span>
+                <span class="tag">成本控制</span>
+                <span class="tag">效果评估</span>
+              </div>
+              <a href="#" class="project-link">查看详情 →</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="lifecycle">
+            <div class="project-image">
+              <div class="image-placeholder">📧</div>
+            </div>
+            <div class="project-content">
+              <h3>营销自动化平台部署</h3>
+              <p>实现营销自动化，建立基于行为的触发机制，人力成本降低60%，效果提升120%。</p>
+              <div class="project-tags">
+                <span class="tag">自动化</span>
+                <span class="tag">营销技术</span>
+                <span class="tag">工具应用</span>
+              </div>
+              <a href="#" class="project-link">查看详情 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 博客/文章列表区域 -->
+    <section id="blog" class="section blog-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>最新文章</h2>
+          <p class="section-subtitle">分享运营思考与行业洞察</p>
+        </div>
+
+        <div class="blog-grid reveal">
+          <article class="blog-card">
+            <div class="blog-date">2025-12-15</div>
+            <h3>如何设计一个有效的用户激活漏斗</h3>
+            <p>本文深入探讨用户激活的关键节点，通过案例分析展示如何将激活率提升30%以上的实践方法。</p>
+            <div class="blog-meta">
+              <span class="blog-tag">增长运营</span>
+              <span class="blog-tag">数据分析</span>
+              <span class="blog-read-time">8分钟阅读</span>
+            </div>
+            <a href="#" class="read-more">继续阅读 →</a>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-date">2025-12-08</div>
+            <h3>A/B测试中的统计陷阱与正确打开方式</h3>
+            <p>详解A/B测试的常见误区、基于统计学的最佳实践，以及如何避免下错决策。</p>
+            <div class="blog-meta">
+              <span class="blog-tag">方法论</span>
+              <span class="blog-tag">统计学</span>
+              <span class="blog-read-time">12分钟阅读</span>
+            </div>
+            <a href="#" class="read-more">继续阅读 →</a>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-date">2025-11-30</div>
+            <h3>从冷启动到持续增长：SaaS产品的生命周期运营</h3>
+            <p>结合真实案例，分享SaaS产品从0到1的增长策略和关键的转折点управления管理阶段。</p>
+            <div class="blog-meta">
+              <span class="blog-tag">产品运营</span>
+              <span class="blog-tag">SaaS</span>
+              <span class="blog-read-time">10分钟阅读</span>
+            </div>
+            <a href="#" class="read-more">继续阅读 →</a>
+          </article>
+        </div>
+
+        <div class="view-all reveal">
+          <a href="#" class="btn secondary-btn">查看所有文章</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-content reveal">
+            <h2>让我们合作</h2>
+            <p>无论您是需要增长咨询、项目合作还是行业交流，我都期待与您联系。</p>
+            
+            <div class="contact-methods">
+              <a href="mailto:hello@example.com" class="contact-method">
+                <span class="contact-icon">✉️</span>
+                <div>
+                  <h4>电子邮件</h4>
+                  <p>hello@example.com</p>
+                </div>
+              </a>
+              <a href="tel:+86 10 1234 5678" class="contact-method">
+                <span class="contact-icon">📱</span>
+                <div>
+                  <h4>电话</h4>
+                  <p>+86 10 1234 5678</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="social-links reveal">
+            <h3>在社交媒体找到我</h3>
+            <div class="social-grid">
+              <a href="https://weibo.com" target="_blank" rel="noopener" class="social-link" title="微博">
+                <i class="fab fa-weibo"></i>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link" title="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="social-link" title="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://zhihu.com" target="_blank" rel="noopener" class="social-link" title="知乎">
+                <i class="fab fa-quora"></i>
+              </a>
+              <a href="https://medium.com" target="_blank" rel="noopener" class="social-link" title="Medium">
+                <i class="fab fa-medium"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Chen CAO. 用心打磨的个人品牌展示网站。</p>
+    </div>
+  </footer>
+</body>
+</html>
